@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="bathExecution">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="tekpyramid.crm.vtiger.createOrganizationName.Tc_02"/>
+      <class name="tekpyramid.crm.vtiger.createOrganizationName.Tc_01"/>
+      <class name="tekpyramid.crm.vtiger.createOrganizationName.Tc_03"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- bathExecution -->
